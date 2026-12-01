@@ -234,3 +234,19 @@ sequenceDiagram
 	narrator ->> session: 朗读音频
 	session ->> client: 音频
 ```
+
+## 相关仓库
+
+### 服务端
+
+- [绘本阅读服务器](https://www.modelscope.cn/studios/JerryWuModelScope/picture-book-reading-server)：https://www.modelscope.cn/studios/JerryWuModelScope/picture-book-reading-server.git
+- [绘本讲解](https://www.modelscope.cn/studios/JerryWuModelScope/picture-book-reading-narrator)：https://www.modelscope.cn/studios/JerryWuModelScope/picture-book-reading-narrator.git
+
+### 客户端
+
+- [Picture Book Reading Client](https://github.com/sizhongyan/picture-book-reading-client)：https://github.com/sizhongyan/picture-book-reading-client.git
+
+### 开发板
+
+- [ESP32-S3 绘本伴读开发板固件](https://github.com/zgmzlb/esp32-shoulder-reader-firmware)：https://github.com/zgmzlb/esp32-shoulder-reader-firmware.git
+
